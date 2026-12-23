@@ -106,3 +106,22 @@
     mobileQuery.addListener(setupObserver); // 舊版 Safari
   }
 })();
+
+// 裝飾性閱讀進度，不改動原本圖表切換功能。
+(function(){
+ const line=document.createElement('div');line.className='reading-line';line.setAttribute('aria-hidden','true');document.body.appendChild(line);
+ let pending=false;function update(){const max=document.documentElement.scrollHeight-innerHeight;line.style.transform='scaleX('+Math.max(0,Math.min(1,max>0?scrollY/max:0))+')';pending=false;}
+ function request(){if(!pending){pending=true;requestAnimationFrame(update);}}
+ addEventListener('scroll',request,{passive:true});addEventListener('resize',request);update();
+})();
+
+// 裝飾背景：以閱讀進度控制光束、城市視差及線索路徑。
+(function(){
+ const layer=document.createElement('div');layer.className='trace-motion';layer.setAttribute('aria-hidden','true');
+ layer.innerHTML='<svg class="trace-route" viewBox="0 0 1000 800" preserveAspectRatio="none"><path d="M980 -30 C710 100 1060 230 870 380 S120 490 100 650 S350 790 20 850" fill="none" stroke="#ff681f" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>';
+ document.body.prepend(layer);
+ const root=document.documentElement, hero=document.querySelector('.hero--image'), reduced=matchMedia('(prefers-reduced-motion: reduce)');let pending=false;
+ function update(){pending=false;const y=Math.max(0,window.scrollY),max=Math.max(1,root.scrollHeight-innerHeight),p=reduced.matches?0:Math.min(1,y/max);root.style.setProperty('--trace-scroll',p.toFixed(4));root.style.setProperty('--trace-drift',(-p*90)+'px');root.style.setProperty('--trace-beam',(p*35-10)+'deg');root.style.setProperty('--hero-drift',(reduced.matches?0:Math.min(y,hero?hero.offsetHeight:0)*.12)+'px');}
+ function request(){if(!pending){pending=true;requestAnimationFrame(update);}}
+ addEventListener('scroll',request,{passive:true});addEventListener('resize',request);if(reduced.addEventListener)reduced.addEventListener('change',request);update();
+})();

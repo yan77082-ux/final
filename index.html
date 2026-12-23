@@ -21,14 +21,14 @@
 
   ============================================================
 -->
-<html>
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- ✏️ 網頁標題 -->
-  <title>專題名稱｜網頁資料敘事</title>
+  <title>失竊之後｜THE TRACE OF THEFT</title>
   <!-- ✏️ 網頁摘要（分享到社群時會顯示） -->
-  <meta name="description" content="用一句話說明這個專題在講什麼。">
+  <meta name="description" content="2021–2025 年臺灣竊盜案件數據調查">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -43,8 +43,8 @@
     <!-- 圖片焦點：如果手機版裁掉了重點，在 header 加上 style="--focus: 30% center"（左右%、上下） -->
     <figure class="hero-media">
       <img
-        src="images/hero.jpg"
-        alt="請用一句話描述這張圖片的內容"
+        src="images/hero-trace.svg"
+        alt="夜間城市剪影、探照燈與沿橘色虛線奔跑的竊賊插畫"
         fetchpriority="high">
     </figure>
 
@@ -55,15 +55,15 @@
       <h1 class="hero-title">失竊之後</h1>
       <!-- ✏️ 小標 -->
       <p class="hero-sub">小偷越來越多?從數據追蹤犯罪線索，揭開 2021–2025 年臺灣竊盜案件的現況、破獲情形與變化趨勢。</p>
-      <a class="scroll-cue" href="#setting">往下捲動 ↓</a>
+      <a class="scroll-cue" href="#hook">往下捲動 ↓</a>
     </div>
 
     <!-- ✏️ 圖片來源（自己拍的也寫「作者自攝」） -->
-    <p class="hero-credit">圖片來源：請填入</p>
+    <p class="hero-credit">圖片來源：依期中海報視覺語彙重新繪製</p>
   </header>
 
 
-  <header class="hero">
+  <header class="hero" id="hook">
     <!-- ✏️ 專題名稱或分類 -->
     <p class="hero-kicker">視覺設計期末專題｜THE TRACE OF THEFT</p>
     <!-- ✏️ 整個專題裡最有衝擊力的一個數字 -->
@@ -114,8 +114,7 @@
             <div class="chart-frame chart-frame--auto">
               <iframe
                 src="https://flo.uri.sh/visualisation/31125168/embed"
-                title="Q3 圖表：請寫一句圖表說明"
-                aria-label="散佈圖"
+                title="Q1 圖表：竊盜案件占比"
                 loading="lazy"
                 scrolling="no"
                 allowfullscreen></iframe>
@@ -126,7 +125,7 @@
               </div>
             </div>
             <!-- ✏️ 圖表下方的小字：資料來源 -->
-            <p class="chart-note">資料來源：資料來源：內政部警政署刑事案件統計資料（2021–2025 年），本研究整理與計算。</p>
+            <p class="chart-note">資料來源：內政部警政署刑事案件統計資料（2021–2025 年），本研究整理與計算。</p>
           </figure>
 
           <!-- 圖表 Q2：比較差異 -->
@@ -136,7 +135,7 @@
               <!-- ✏️ -->
               <iframe
                 src="https://flo.uri.sh/visualisation/31116605/embed"
-                title="Q2 圖表：請寫一句圖表說明"
+                title="Q2 圖表：竊盜案件破獲率"
                 loading="lazy"
                 allowfullscreen></iframe>
               <div class="chart-placeholder" aria-hidden="true">
@@ -145,7 +144,7 @@
                 <code>https://flo.uri.sh/visualisation/…/embed</code>
               </div>
             </div>
-            <p class="chart-note">資料來源：資料來源：內政部警政署刑事案件統計資料（2021–2025 年），本研究整理與計算。</p>
+            <p class="chart-note">資料來源：內政部警政署刑事案件統計資料（2021–2025 年），本研究整理與計算。</p>
           </figure>
 
           <!-- 圖表 Q3：趨勢或關係 -->
@@ -155,7 +154,7 @@
               <!-- ✏️ -->
               <iframe
                 src="https://flo.uri.sh/visualisation/31131626/embed"
-                title="Q3 圖表：請寫一句圖表說明"
+                title="Q3 圖表：竊盜案件數變化"
                 loading="lazy"
                 allowfullscreen></iframe>
               <div class="chart-placeholder" aria-hidden="true">
@@ -164,7 +163,7 @@
                 <code>https://datawrapper.dwcdn.net/…</code>
               </div>
             </div>
-            <p class="chart-note">資料來源：資料來源：內政部警政署刑事案件統計資料（2021–2025 年），本研究整理與計算。</p>
+            <p class="chart-note">資料來源：內政部警政署刑事案件統計資料（2021–2025 年），本研究整理與計算。</p>
           </figure>
 
         </div>
@@ -247,9 +246,9 @@
         <!-- ✏️ 每張圖的來源與製作工具 -->
         <h3>資料來源</h3>
         <ul>
-          <li>Q1：內政部警政署，106-115（民國），〈警察機關受處理刑事案件〉，<a href="#">https://statis.moi.gov.tw/micst/webMain.aspx?k=menum</a>。製作工具：Flourish</li>
-          <li>Q2：內政部警政署，106-115（民國），〈警察機關受處理刑事案件〉，<a href="#">https://statis.moi.gov.tw/micst/webMain.aspx?k=menum</a>。製作工具：Datawrapper／Flourish</li>
-          <li>Q3：內政部警政署，106-115（民國），〈警察機關受處理刑事案件〉，<a href="#">https://statis.moi.gov.tw/micst/webMain.aspx?k=menum</a>。製作工具：Datawrapper／Flourish</li>
+          <li>Q1：內政部警政署，106-115（民國），〈警察機關受處理刑事案件〉，<a href="https://statis.moi.gov.tw/micst/webMain.aspx?k=menum">https://statis.moi.gov.tw/micst/webMain.aspx?k=menum</a>。製作工具：Flourish</li>
+          <li>Q2：內政部警政署，106-115（民國），〈警察機關受處理刑事案件〉，<a href="https://statis.moi.gov.tw/micst/webMain.aspx?k=menum">https://statis.moi.gov.tw/micst/webMain.aspx?k=menum</a>。製作工具：Datawrapper／Flourish</li>
+          <li>Q3：內政部警政署，106-115（民國），〈警察機關受處理刑事案件〉，<a href="https://statis.moi.gov.tw/micst/webMain.aspx?k=menum">https://statis.moi.gov.tw/micst/webMain.aspx?k=menum</a>。製作工具：Datawrapper／Flourish</li>
         </ul>
 
         <!-- ✏️ -->
